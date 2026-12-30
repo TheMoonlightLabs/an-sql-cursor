@@ -1,0 +1,7 @@
+name = "an-app-sql-cursor"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-sql-cursor.sorcora.com"
+custom_domain = true
